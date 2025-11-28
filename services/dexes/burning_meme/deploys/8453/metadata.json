@@ -1,0 +1,10 @@
+[
+    {
+        "name": "burning_meme",
+        "type": "burning_meme",
+        "enabled": true,
+        "contracts": {
+            "UniswapV2Factory": "0x4838127D58e5596Cfd02E7F46C039C156f320c68"
+        }
+    }
+]

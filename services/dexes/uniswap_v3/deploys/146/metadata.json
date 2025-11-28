@@ -1,0 +1,18 @@
+[
+    {
+        "name": "shadow",
+        "type": "uniswap_v3",
+        "enabled": true,
+        "contracts": {
+            "UniswapV3Factory": "0xcD2d0637c94fe77C2896BbCBB174cefFb08DE6d7"
+        }
+    },
+    {
+        "name": "uniswap_v3",
+        "type": "uniswap_v3",
+        "enabled": true,
+        "contracts": {
+            "UniswapV3Factory": "0xcb2436774c3e191c85056d248ef4260ce5f27a9d"
+        }
+    }
+]

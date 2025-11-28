@@ -1,0 +1,11 @@
+[
+    {
+        "name": "telswap",
+        "type": "uniswap_v2",
+        "enabled": true,
+        "contracts": {
+            "UniswapV2Router": "0x76b5628c7071c9cb587f38c78943c5a55c77ee3f",
+            "UniswapV2Factory": "0x764eca68a03ff1eb710e7d1a02c2e7c008877f2f"
+        }
+    }
+]

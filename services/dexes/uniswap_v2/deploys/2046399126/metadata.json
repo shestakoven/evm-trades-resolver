@@ -1,0 +1,20 @@
+[
+  {
+    "name": "sushiswap",
+    "type": "uniswap_v2",
+    "enabled": true,
+    "contracts": {
+      "UniswapV2Router": "0x4cddf8D1473df386b926ec14b23bfbD566CE827a",
+      "UniswapV2Factory": "0x1aaF6eB4F85F8775400C1B10E6BbbD98b2FF8483"
+    }
+  },
+  {
+    "name": "capital_dex",
+    "type": "uniswap_v2",
+    "enabled": true,
+    "contracts": {
+      "UniswapV2Router": "0x698EA133CBA3BACD4aA6405411d8e8c1726D5f61",
+      "UniswapV2Factory": "0xc318a82CB7c2B0faf7e355BB8F285016956aBF55"
+    }
+  }
+]

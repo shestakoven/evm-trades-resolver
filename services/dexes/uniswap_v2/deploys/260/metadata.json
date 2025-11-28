@@ -1,0 +1,10 @@
+[
+    {
+        "name": "guru",
+        "type": "uniswap_v2",
+        "enabled": true,
+        "contracts": {
+            "UniswapV2Factory": "0x01a43Ad6C4244F820d9238d37AEc4867854c1044"
+        }
+    }
+]

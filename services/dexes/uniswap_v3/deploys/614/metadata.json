@@ -1,0 +1,10 @@
+[
+    {
+        "name": "graphlinq",
+        "type": "uniswap_v3",
+        "enabled": true,
+        "contracts": {
+            "UniswapV3Factory": "0x0e70926ae867d4de6e056c29fab16b0896b731bf"
+        }
+    }
+]

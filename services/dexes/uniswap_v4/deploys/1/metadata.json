@@ -1,0 +1,11 @@
+[
+    {
+        "name": "uniswap_v4",
+        "type": "uniswap_v4",
+        "enabled": true,
+        "contracts": {
+            "PoolManager": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+            "StateView": "0x7ffe42c4a5deea5b0fec41c94c136cf115597227"
+        }
+    }
+]

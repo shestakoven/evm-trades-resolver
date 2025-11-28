@@ -1,0 +1,11 @@
+[
+  {
+    "name": "mswap",
+    "type": "uniswap_v2",
+    "enabled": true,
+    "contracts": {
+      "UniswapV2Router": "0x83700f69B0173ebB46fDAd89A4b27eB7ef171118",
+      "UniswapV2Factory": "0x338bCC4efd3cA000D123d7352b362Fc6D5B3D829"
+    }
+  }
+]

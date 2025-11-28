@@ -1,0 +1,10 @@
+[
+    {
+        "name": "sushiswap_v3",
+        "type": "uniswap_v3",
+        "enabled": true,
+        "contracts": {
+            "UniswapV3Factory": "0x51d15889b66A2c919dBbD624d53B47a9E8feC4bB"
+        }
+    }
+]
